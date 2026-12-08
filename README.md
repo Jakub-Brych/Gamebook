@@ -1,1 +1,1 @@
-jsdgfb
+kokoti vy mrdky zkurvený
